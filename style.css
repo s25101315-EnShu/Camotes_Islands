@@ -401,6 +401,55 @@ footer {
     opacity: 1;
     transform: translateY(0);
 }
+ /* REPORTERS */
+.reporters-section {
+    background: #f4f7ef;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.reporters-section h2 {
+    color: #315b3b;
+    font-size: 28px;
+}
+
+.reporters-section > p {
+    color: #687b68;
+    margin-bottom: 30px;
+}
+
+.reporters-list {
+    max-width: 750px;
+    margin: auto;
+}
+
+.reporter {
+    background: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.reporter h3 {
+    color: #315b3b;
+    margin-bottom: 10px;
+}
+
+.reporter p {
+    color: #666;
+    font-size: 14px;
+    margin: 6px;
+}
+
+.reporter a {
+    color: #54845b;
+    text-decoration: none;
+}
+
+.reporter a:hover {
+    text-decoration: underline;
+}
 
 /* MOBILE RESPONSIVE */
 
